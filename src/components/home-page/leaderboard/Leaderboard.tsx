@@ -55,13 +55,14 @@ const Leaderboard = () => {
             <tr>
               <th>Place</th>
               <th>Name</th>
-              <th>Points</th>
+              <th>All-Time</th>
+              <th>Current</th>
             </tr>
           </thead>
           <tbody>
             {filtered.length === 0 ? (
               <tr>
-                <td colSpan={3} className="no-results">
+                <td colSpan={4} className="no-results">
                   No matching names
                 </td>
               </tr>
@@ -93,6 +94,9 @@ const Leaderboard = () => {
                       )}
                     </td>
                     <td className="points-cell">{row.points.toLocaleString()}</td>
+                    <td className="points-cell">
+                      {row.current_points != null ? row.current_points.toLocaleString() : "—"}
+                    </td>
                   </tr>
                 );
               })

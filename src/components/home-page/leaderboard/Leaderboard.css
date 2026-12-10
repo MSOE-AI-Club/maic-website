@@ -56,8 +56,9 @@
   width: 18%;
 }
 
-.leaderboard-table th:nth-child(3) {
-  width: 22%;
+.leaderboard-table th:nth-child(3),
+.leaderboard-table th:nth-child(4) {
+  width: 20%;
 }
 
 .leaderboard-table td {
