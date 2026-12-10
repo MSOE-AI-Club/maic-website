@@ -63,7 +63,10 @@ export interface DashboardMerchItem {
 export interface DashboardLeader {
   rank: number;
   name: string;
+  /** All-time points. */
   points: number;
+  /** Spendable balance. Absent from payloads older than the dashboard's current-points change. */
+  current_points?: number;
   events_attended: number;
   badges: Array<{ id: string; name: string; icon: string | null }>;
 }
